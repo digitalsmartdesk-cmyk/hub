@@ -6,27 +6,47 @@
 <title>Brand Portfolio Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
 <header class="site-header">
-  <div class="header-inner">
-    <p class="eyebrow">Navigation Hub</p>
-    <div class="hero"><h1>Brand Portfolio</h1></div>
-    <div class="tab-bar-scroll">
-      <nav class="tab-bar" id="tab-bar"></nav>
+  <div class="strip" id="strip" aria-hidden="true"></div>
+  <div class="wrap header-inner">
+    <div class="hero">
+      <div class="hero-title">
+        <p class="eyebrow mono">Navigation hub · hub.growthoriginator.in</p>
+        <h1>Brand Portfolio</h1>
+      </div>
+      <dl class="stats" id="stats"></dl>
+    </div>
+    <div class="search-block">
+      <label for="hub-search" class="mono search-label">Search every brand, site, channel and inbox</label>
+      <div class="search-row">
+        <div class="search-field">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input id="hub-search" class="search" type="search" autocomplete="off" placeholder="Try “quizykoo”, “policy” or “gmail”">
+        </div>
+        <button type="button" class="clear" id="clear" hidden>Clear</button>
+      </div>
     </div>
   </div>
 </header>
 
-<div class="content">
-  <main id="tab-content"></main>
-  <footer class="page-footer">
-    <p>NAVIGATION HUB · GROWTHORIGINATOR</p>
-  </footer>
-</div>
+<main class="wrap layout">
+  <nav class="rail" aria-label="Sections">
+    <div class="rail-list" id="tab-bar"></div>
+    <p class="rail-foot mono">Links open in a new tab. Copy buttons put the address on your clipboard.</p>
+  </nav>
+  <section class="content" id="content" aria-live="polite"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-inner">
+    <p class="mono">Navigation hub · GrowthOriginator</p>
+    <a class="mono" href="https://growthoriginator.in" target="_blank" rel="noopener noreferrer">growthoriginator.in</a>
+  </div>
+</footer>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
