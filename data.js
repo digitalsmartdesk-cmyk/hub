@@ -110,8 +110,8 @@ const HUB = {
     ] }
   ],
   privateLinks: [
-    { name: "Task", url: "https://claude.ai/artifact/UJ41rjpNUyqwiDcYhfdhLd", domain: "claude.ai/artifact/UJ41rjpN…" },
-    { name: "Money", url: "https://claude.ai/artifact/JtugJPqvTsXVBrEnfG26Yd", domain: "claude.ai/artifact/JtugJPqv…" },
+    { name: "Task", url: "https://claude.ai/artifact/PTAtePuWfXXYXuhRZa1YiM", domain: "claude.ai/artifact/PTAtePuW…" },
+    { name: "Revenue", url: "https://claude.ai/artifact/LPNrSMEE784wbYabyZLzHg", domain: "claude.ai/artifact/LPNrSMEE…" },
     { name: "Writing", url: "https://claude.ai/artifact/JXRHkAzYX3HtXLjzTAWD6H", domain: "claude.ai/artifact/JXRHkAzY…" }
   ],
   brands: [
