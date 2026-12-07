@@ -101,7 +101,8 @@ const HUB = {
       { name: "IMO Tracker", url: "https://imotracker.quizykoo.online/", domain: "imotracker.quizykoo.online" },
       { name: "Cadence", url: "https://cadence.quizykoo.online/", domain: "cadence.quizykoo.online" },
       { name: "Undercurrent Heu", url: "https://undercurrent-heu.quizykoo.online", domain: "undercurrent-heu.quizykoo.online" },
-      { name: "Heu Verticals", url: "https://heuverticals.growthoriginator.in", domain: "heuverticals.growthoriginator.in" }
+      { name: "Meridian Heu", url: "https://meridian-heu.quizykoo.online", domain: "meridian-heu.quizykoo.online" },
+      { name: "Verticals", url: "https://verticals.quizykoo.online", domain: "verticals.quizykoo.online" }
     ] },
     { title: "Quizykoo Sites", links: [
       { name: "Quizykoo (Home)", url: "https://home.quizykoo.com", domain: "home.quizykoo.com" }
