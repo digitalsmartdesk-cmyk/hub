@@ -93,8 +93,10 @@ footer.site-footer{border-top:1px solid var(--rule)}
 
 /* Phone / narrow: menu becomes a horizontal scroller */
 @media (max-width:820px){
-  .rail{max-width:none;flex-basis:100%}
-  .rail-list{flex-direction:row;overflow-x:auto;padding-bottom:4px}
-  .tab{width:auto;white-space:nowrap}
-  .tab .count,.rail-foot{display:none}
+  .layout{gap:28px}
+  .rail{max-width:none;flex:1 1 100%;width:100%;min-width:0}
+  .rail-list{flex-direction:row;flex-wrap:wrap;gap:8px}
+  .tab{width:auto;flex:0 0 auto;min-height:44px;padding:8px 14px;gap:8px;border:1px solid var(--c);background:#FBFAF6;white-space:nowrap}
+  .tab .num,.rail-foot{display:none}
+  .tab.is-active{background:var(--c)}
 }
